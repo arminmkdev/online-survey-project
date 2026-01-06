@@ -1,1 +1,13 @@
+@font-face {
+  font-family: Nazanin;
+  src: url(../assets/fonts/Nazanin/Nazanin.eot);
+  src: url(../assets/fonts/Nazanin/Nazanin.ttf);
+  src: url(../assets/fonts/Nazanin/Nazanin.woff);
+}
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Nazanin, sans-serif;
+}
