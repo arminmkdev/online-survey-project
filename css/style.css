@@ -6,9 +6,9 @@
 }
 
 :root {
-  --font-color: #F1F3E0;
-  --primary-color: #D2DCB6;
-  --secondary-color: #A1BC98;
+  --font-color: #f1f3e0;
+  --primary-color: #d2dcb6;
+  --secondary-color: #a1bc98;
   --background-color: #778873;
 }
 
@@ -17,4 +17,31 @@
   padding: 0;
   box-sizing: border-box;
   font-family: Nazanin, sans-serif;
+}
+
+body {
+  --sb-size: 12px;
+  --sb-thumb-color: var(--font-color);
+  --sb-track-color: var(--background-color);
+  background-color: var(--background-color);
+}
+
+body::-webkit-scrollbar {
+  width: var(--sb-size);
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--sb-track-color);
+  border-radius: 20px;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: var(--sb-thumb-color);
+  border-radius: 20px;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  body {
+    scrollbar-color: var(--sb-thumb-color) var(--sb-track-color);
+  }
 }
