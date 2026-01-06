@@ -5,6 +5,13 @@
   src: url(../assets/fonts/Nazanin/Nazanin.woff);
 }
 
+:root {
+  --font-color: #F1F3E0;
+  --primary-color: #D2DCB6;
+  --secondary-color: #A1BC98;
+  --background-color: #778873;
+}
+
 * {
   margin: 0;
   padding: 0;
