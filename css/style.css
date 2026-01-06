@@ -23,7 +23,7 @@
 }
 
 body {
-  --sb-size: 12px;
+  --sb-size: 9px;
   --sb-thumb-color: var(--font-color);
   --sb-track-color: var(--background-color);
   background-color: var(--background-color);
