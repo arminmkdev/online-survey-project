@@ -17,6 +17,8 @@
   padding: 0;
   box-sizing: border-box;
   font-family: Nazanin, sans-serif;
+  text-decoration: none;
+  color: var(--font-color);
 }
 
 body {
@@ -24,6 +26,7 @@ body {
   --sb-thumb-color: var(--font-color);
   --sb-track-color: var(--background-color);
   background-color: var(--background-color);
+  font-size: 1.65rem;
 }
 
 body::-webkit-scrollbar {
