@@ -28,6 +28,7 @@ body {
   --sb-track-color: var(--background-color);
   background-color: var(--background-color);
   font-size: 1.65rem;
+  direction: rtl;
 }
 
 body::-webkit-scrollbar {
