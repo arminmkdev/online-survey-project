@@ -1,0 +1,7 @@
+input[type="tel"] {
+  text-align: end;
+}
+
+input[type="tel"]:focus {
+  text-align: start;
+}
