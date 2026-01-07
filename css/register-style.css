@@ -91,4 +91,5 @@ button[type="submit"]:active {
   flex-direction: column;
   align-items: flex-start;
   width: 35%;
+  margin-top: 15px;
 }
